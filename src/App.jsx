@@ -382,6 +382,7 @@ export default function App() {
       </header>
 
       {/* HERO SECTION WITH INTERACTIVE 3D BARBELL + FACILITY SLIDER */}
+      <main>
       <section
         id="top"
         className="relative z-10 flex min-h-[86vh] items-center overflow-hidden pt-6 pb-12 sm:min-h-[90vh] sm:pt-10 sm:pb-16"
@@ -1026,6 +1027,7 @@ export default function App() {
         </div>
       </section>
       </ScrollReveal>
+      </main>
 
       {/* LOCATION & FOOTER */}
       <footer className="relative z-10 mt-14 border-t border-white/10 bg-[#07080b]/95">
